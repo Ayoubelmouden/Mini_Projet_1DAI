@@ -1,0 +1,100 @@
+/* ===== Style général ===== */
+
+
+/* ===== Conteneur principal ===== */
+.container {
+    display: flex;
+    /* Active Flexbox */
+
+    justify-content: space-between;
+    /* espace entre image et texte */
+
+    align-items: flex-start;
+    /* aligne en haut */
+
+    gap: 40px;
+
+    max-width: 1000px;
+    margin: auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* ===== Image ===== */
+.product-image {
+    flex: 1;
+}
+
+.product-image img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+/* ===== Infos ===== */
+.product-info {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    /* éléments en colonne */
+
+    gap: 20px;
+}
+
+/* Prix */
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e90ff;
+}
+
+/* ===== Tailles ===== */
+.sizes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Conteneur des pointures */
+.size-options {
+    display: flex;
+    /* aligne les tailles horizontalement */
+
+    gap: 10px;
+    flex-wrap: wrap;
+    /* permet de passer à la ligne si besoin */
+}
+
+/* Case taille */
+.size {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* centre le texte */
+
+    border: 1px solid #1e90ff;
+    color: #1e90ff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hover simple */
+.size:hover {
+    background-color: #1e90ff;
+    color: white;
+}
+
+/* Bouton */
+.btn {
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+

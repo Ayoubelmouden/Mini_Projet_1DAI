@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Votre Panier</title>
+  <link rel="stylesheet" href="/styles/main.css">
+  <link rel="stylesheet" href="/styles/panier.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <!-- Logo -->
+    <a href="home.html" class="logo">KINETIX</a>
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <a href="#" class="nav-link">Nouveautés</a>
+      <a href="#" class="nav-link">Homme</a>
+      <a href="#" class="nav-link">Femme</a>
+      <a href="#" class="nav-link">Enfant</a>
+      <a href="#" class="nav-link promo">Promotions</a>
+    </nav>
+
+    <!-- Icônes -->
+    <div class="icons">
+      <a href="#" class="icon-btn" title="Recherche">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </a>
+      <a href="login.html" class="icon-btn" title="Mon compte">
+        <i class="fa-regular fa-user"></i>
+      </a>
+      <a href="favorite.html" class="icon-btn" title="Favoris">
+        <i class="fa-regular fa-heart"></i>
+      </a>
+      <a href="panier.html" class="icon-btn cart" title="Panier">
+        <i class="fa-solid fa-bag-shopping"></i>
+      </a>
+    </div>
+
+  </header>
+
+
+  <main class="container">
+
+    <!-- TITRE -->
+    <div class="cart-header">
+      <h1>Votre Panier</h1>
+      <div class="cart-meta">
+        <span>2 articles</span>
+        <a href="home.html">Continuer vos achats →</a>
+      </div>
+    </div>
+
+    <!-- CONTENU : articles + résumé -->
+    <div class="cart-content">
+
+      <!-- LISTE DES ARTICLES -->
+      <div class="cart-items">
+
+        <!-- Article 1 -->
+        <div class="cart-item">
+          <img src="../images/men_Produit/produit5.jpg" alt="Nike Air Zoom" />
+          <div class="item-info">
+            <span class="brand">NIKE</span>
+            <h2>Air Zoom Pegasus 40</h2>
+            <p>Taille : <strong>42</strong> Couleur : <strong>Blanc/Bleu</strong></p>
+            <div class="quantity">
+              <button>−</button>
+              <span>1</span>
+              <button>+</button>
+            </div>
+          </div>
+          <div class="item-right">
+            <span class="price">139,99 €</span>
+            <button class="btn-remove">🗑 Supprimer</button>
+          </div>
+        </div>
+
+        <!-- Article 2 -->
+        <div class="cart-item">
+          <img src="../images/men_Produit/produit1.jpg" alt="Adidas Ultraboost" />
+          <div class="item-info">
+            <span class="brand">ADIDAS</span>
+            <h2>Ultraboost Light</h2>
+            <p>Taille : <strong>43</strong> Couleur : <strong>Bleu Marine</strong></p>
+            <div class="quantity">
+              <button>−</button>
+              <span>1</span>
+              <button>+</button>
+            </div>
+          </div>
+          <div class="item-right">
+            <span class="price">190,00 €</span>
+            <button class="btn-remove">🗑 Supprimer</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RÉSUMÉ COMMANDE -->
+      <aside class="cart-summary">
+        <h3>Résumé de la commande</h3>
+
+        <div class="summary-row">
+          <span>Sous-total (2 articles)</span>
+          <span>329,99 €</span>
+        </div>
+        <div class="summary-row">
+          <span class="link">Livraison estimée</span>
+          <span>Gratuite</span>
+        </div>
+        <div class="summary-row">
+          <span>Taxes</span>
+          <span>Incluses</span>
+        </div>
+
+        <div class="promo">
+          <label>Code promotionnel</label>
+          <div class="promo-input">
+            <input type="text" placeholder="Entrez votre code" />
+            <button>Appliquer</button>
+          </div>
+        </div>
+
+        <div class="summary-total">
+          <span>Total</span>
+          <span>329,99 €</span>
+        </div>
+
+        <button class="btn-checkout">Passer à la caisse</button>
+        <p class="secure">🔒 Paiement 100% sécurisé</p>
+      </aside>
+
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+
+    <div class="footer-section">
+      <h3>KICKSPRO</h3>
+      <p>Chaussures modernes et performantes.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Boutique</h4>
+      <a href="#">Homme</a>
+      <a href="#">Femme</a>
+      <a href="#">Enfant</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Service Client</h4>
+      <a href="#">Contact</a>
+      <a href="#">Retour</a>
+      <a href="#">FAQ</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Mon Compte</h4>
+      <a href="login.html">Connexion</a>
+      <a href="#">Commandes</a>
+    </div>
+
+  </footer>
+
+</body>
+
+</html>
